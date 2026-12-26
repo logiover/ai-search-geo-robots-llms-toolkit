@@ -1,0 +1,21 @@
+# Reference AI-Search-Friendly robots.txt (2026)
+# Test your own rules at https://logiover.com/tools/robots-txt-ai-bot-checker/
+User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://yourdomain.com/sitemap-index.xml
